@@ -1,0 +1,313 @@
+/* ===========================
+   CLASSIC CV
+=========================== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #333333;
+  line-height: 1.5;
+  margin: 0;
+  padding: 40px;
+  background-color: #f5f5f5;
+}
+
+.resume-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 50px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  margin-right: 30px;
+  flex-shrink: 0;
+}
+
+.header-text h1 { color: #0b4375; margin: 0 0 5px 0; font-size: 28px; letter-spacing: 0.5px; }
+.header-text h3 { color: #555555; margin: 0 0 15px 0; font-size: 16px; font-weight: 600; }
+
+.contact-info {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 5px 15px;
+  font-size: 14px;
+}
+.contact-label { font-weight: bold; }
+
+h2.section-title {
+  color: #0b4375; font-size: 16px; margin: 25px 0 5px 0;
+  text-transform: uppercase; letter-spacing: 0.5px;
+}
+
+hr { border: none; height: 1px; background-color: #0b4375; margin-bottom: 15px; }
+
+p.summary-text { font-size: 13.5px; text-align: justify; margin: 0 0 20px 0; }
+
+.entry { margin-bottom: 18px; }
+
+.entry-header {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; gap: 12px;
+  font-size: 14px; margin-bottom: 5px;
+}
+
+.job-title { font-weight: bold; }
+.company-name { font-weight: normal; }
+.date { font-weight: bold; white-space: nowrap; }
+
+.sub-details { font-size: 13.5px; margin-top: -3px; margin-bottom: 5px; color: #555; }
+
+ul { margin: 0; padding-left: 20px; font-size: 13.5px; }
+li { margin-bottom: 4px; }
+
+.info-list li { list-style-type: disc; margin-bottom: 8px; }
+.info-list strong { color: #111; }
+
+/* ===========================
+   FLOATING ACTION BUTTON
+=========================== */
+.fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  transition: opacity 0.15s ease;
+}
+
+.fab:hover { opacity: 0.7; }
+.fab:active { opacity: 0.5; }
+
+.fab--modern { background: #fff; color: #111; border: 1px solid #d0d0d0; }
+.fab--classic { background: #111; color: #fff; border: 1px solid #111; }
+
+.fab-icon { font-size: 14px; line-height: 1; }
+.fab-label { display: none; }
+
+/* ===========================
+   MODERN PORTFOLIO — Minimalist
+=========================== */
+:root {
+  --mp-text:   #111111;
+  --mp-muted:  #555555;
+  --mp-light:  #999999;
+  --mp-border: #e5e5e5;
+  --mp-bg:     #ffffff;
+  --mp-alt:    #fafafa;
+}
+
+.mod {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--mp-text);
+  background: var(--mp-bg);
+}
+
+/* Nav */
+.mod-nav {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 48px; height: 56px;
+  background: #fff;
+  border-bottom: 1px solid var(--mp-border);
+}
+.mod-brand {
+  font-size: 13px; font-weight: 700; letter-spacing: 1px;
+  color: var(--mp-text);
+}
+.mod-navlinks { display: flex; gap: 0; }
+.mod-navlinks a {
+  font-size: 13px; font-weight: 400; color: var(--mp-muted);
+  padding: 4px 14px; text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.mod-navlinks a:hover { color: var(--mp-text); border-bottom-color: var(--mp-text); }
+
+/* Hero */
+.mod-hero {
+  padding: 96px 48px 80px;
+  border-bottom: 1px solid var(--mp-border);
+}
+.mod-badge {
+  font-size: 11px; font-weight: 600; letter-spacing: 1px;
+  text-transform: uppercase; color: var(--mp-light);
+  margin-bottom: 20px;
+}
+.mod-name {
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  line-height: 1.05;
+  color: var(--mp-text);
+  margin-bottom: 14px;
+}
+.mod-name span { color: var(--mp-text); }
+.mod-role { font-size: 16px; color: var(--mp-muted); margin-bottom: 12px; }
+.mod-desc {
+  font-size: 14px; color: var(--mp-muted);
+  max-width: 500px; line-height: 1.75; margin-bottom: 32px;
+}
+
+.mod-chips { display: flex; flex-wrap: wrap; gap: 12px; }
+.mod-chip {
+  font-size: 12px; color: var(--mp-muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--mp-border);
+  padding-bottom: 1px;
+  transition: color 0.15s, border-color 0.15s;
+}
+.mod-chip:hover { color: var(--mp-text); border-bottom-color: var(--mp-text); }
+
+/* Sections */
+.mod-section { padding: 72px 0; border-bottom: 1px solid var(--mp-border); }
+.mod-section--alt { background: var(--mp-alt); }
+.mod-container { max-width: 860px; margin: 0 auto; padding: 0 48px; }
+
+.mod-tag {
+  display: block;
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--mp-light);
+  margin-bottom: 8px;
+}
+.mod-title {
+  font-size: clamp(20px, 3vw, 28px); font-weight: 700;
+  color: var(--mp-text); letter-spacing: -0.3px; margin-bottom: 36px;
+}
+
+/* About */
+.mod-about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.mod-about-text { font-size: 14px; line-height: 1.8; color: var(--mp-muted); }
+.mod-about-text strong { color: var(--mp-text); font-weight: 600; }
+.mod-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; border: 1px solid var(--mp-border); }
+.mod-stat {
+  padding: 24px 20px;
+  background: #fff;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.mod-stat-n { font-size: 28px; font-weight: 700; color: var(--mp-text); line-height: 1; }
+.mod-stat-l { font-size: 11px; font-weight: 500; color: var(--mp-light); text-transform: uppercase; letter-spacing: 1px; }
+
+/* Skills */
+.mod-skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0; border: 1px solid var(--mp-border); }
+.mod-skill-card {
+  padding: 24px;
+  border-right: 1px solid var(--mp-border);
+  border-bottom: 1px solid var(--mp-border);
+}
+.mod-skill-cat { font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--mp-light); margin-bottom: 14px; }
+.mod-skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.mod-skill-tag {
+  font-size: 12px; color: var(--mp-muted);
+  border: 1px solid var(--mp-border);
+  padding: 2px 10px; border-radius: 2px;
+}
+
+/* Timeline */
+.mod-timeline { display: flex; flex-direction: column; gap: 0; }
+.mod-tl-item { border-left: 1px solid var(--mp-border); padding: 0 0 32px 28px; position: relative; }
+.mod-tl-item:last-child { padding-bottom: 0; }
+.mod-tl-dot {
+  position: absolute; left: -5px; top: 4px;
+  width: 9px; height: 9px;
+  background: var(--mp-text);
+  border-radius: 50%;
+}
+.mod-tl-card { background: none; border: none; padding: 0; }
+.mod-tl-period {
+  display: inline-block; font-size: 11px; font-weight: 500;
+  color: var(--mp-light); letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+.mod-tl-card h3 { font-size: 16px; font-weight: 600; color: var(--mp-text); margin-bottom: 3px; }
+.mod-tl-company { font-size: 13px; color: var(--mp-muted); margin-bottom: 14px; }
+.mod-tl-card ul { padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 5px; }
+.mod-tl-card li { font-size: 13px; color: var(--mp-muted); padding-left: 14px; position: relative; line-height: 1.6; }
+.mod-tl-card li::before { content: '–'; position: absolute; left: 0; color: var(--mp-light); }
+
+/* Projects */
+.mod-proj-card {
+  border: 1px solid var(--mp-border);
+  padding: 28px;
+  display: flex; flex-direction: column; gap: 16px;
+}
+.mod-proj-header { display: flex; justify-content: space-between; align-items: flex-start; }
+.mod-proj-year { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: var(--mp-light); display: block; margin-bottom: 6px; }
+.mod-proj-name { font-size: 19px; font-weight: 700; color: var(--mp-text); margin-bottom: 3px; }
+.mod-proj-sub { font-size: 13px; color: var(--mp-muted); }
+.mod-proj-icon { display: none; }
+.mod-proj-card > ul { padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 5px; }
+.mod-proj-card li { font-size: 13px; color: var(--mp-muted); padding-left: 14px; position: relative; line-height: 1.6; }
+.mod-proj-card li::before { content: '–'; position: absolute; left: 0; color: var(--mp-light); }
+.mod-proj-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.mod-ptag {
+  font-size: 11px; font-weight: 500; color: var(--mp-muted);
+  border: 1px solid var(--mp-border);
+  padding: 2px 10px; border-radius: 2px;
+}
+
+/* Footer */
+.mod-footer {
+  text-align: center; padding: 24px;
+  border-top: 1px solid var(--mp-border);
+  font-size: 12px; color: var(--mp-light);
+  background: var(--mp-bg);
+}
+
+/* ===========================
+   RESPONSIVE — Classic CV (≤ 640px)
+=========================== */
+@media (max-width: 640px) {
+  body { padding: 16px; }
+  .resume-container { padding: 28px 20px; }
+  .header { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .profile-img { width: 90px; height: 112px; margin-right: 0; }
+  .header-text h1 { font-size: 22px; }
+  .header-text h3 { font-size: 14px; }
+  .entry-header { flex-direction: column; gap: 2px; }
+  .date { font-size: 13px; color: #555; }
+}
+
+@media (max-width: 400px) {
+  body { padding: 8px; }
+  .resume-container { padding: 20px 16px; }
+  .header-text h1 { font-size: 19px; }
+}
+
+/* ===========================
+   RESPONSIVE — Modern Minimalist (≤ 768px)
+=========================== */
+@media (max-width: 768px) {
+  .mod-nav { padding: 0 20px; }
+  .mod-navlinks { display: none; }
+  .mod-hero { padding: 64px 20px 56px; }
+  .mod-container { padding: 0 20px; }
+  .mod-about-grid { grid-template-columns: 1fr; gap: 32px; }
+  .mod-stats { grid-template-columns: 1fr 1fr; }
+  .mod-skills-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .mod-chips { flex-direction: column; gap: 8px; }
+  .mod-section { padding: 48px 0; }
+  .mod-skills-grid { grid-template-columns: 1fr 1fr; }
+  .mod-tl-item { padding-left: 20px; }
+  .mod-proj-card { padding: 20px; }
+}
